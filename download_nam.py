@@ -100,35 +100,49 @@ def print_tone_info(tone):
 
 def download_models_for_tone(tone_id, tone_title, headers, output_dir):
     url = f"{API_URL}/models"
-    params = {
-        "tone_id": tone_id,
-        "architecture": "2" # NAM A2
-    }
+    page = 1
+    total_downloaded = 0
     
-    try:
-        res = requests.get(url, headers=headers, params=params)
-        if res.status_code != 200:
-            print(f"  Nie udało się pobrać listy modeli dla ID {tone_id} (status {res.status_code})")
-            return
-            
-        models_data = res.json()
-        models = models_data.get("data", []) if isinstance(models_data, dict) else models_data
+    while True:
+        params = {
+            "tone_id": tone_id,
+            "architecture": "2", # NAM A2
+            "page": page
+        }
         
-        if not models:
-            print(f"  Brak kompatybilnych modeli NAM A2 dla brzmienia: {tone_title}")
-            return
-            
-        for model in models:
-            model_url = model.get("model_url")
-            filename = model.get("name") or model.get("filename") or f"{sanitize_filename(tone_title)}.nam"
-            if not filename.endswith(".nam"):
-                filename += ".nam"
+        try:
+            res = requests.get(url, headers=headers, params=params)
+            if res.status_code != 200:
+                print(f"  Nie udało się pobrać listy modeli dla ID {tone_id} (strona {page}, status {res.status_code})")
+                break
                 
-            output_path = os.path.join(output_dir, filename)
-            download_file(model_url, headers, output_path)
+            models_data = res.json()
+            models = models_data.get("data", []) if isinstance(models_data, dict) else models_data
             
-    except Exception as e:
-        print(f"  Błąd podczas pobierania modeli dla brzmienia {tone_title}: {e}")
+            if not models:
+                if page == 1:
+                    print(f"  Brak kompatybilnych modeli NAM A2 dla brzmienia: {tone_title}")
+                break
+                
+            for model in models:
+                model_url = model.get("model_url")
+                filename = model.get("name") or model.get("filename") or f"{sanitize_filename(tone_title)}.nam"
+                if not filename.endswith(".nam"):
+                    filename += ".nam"
+                    
+                output_path = os.path.join(output_dir, filename)
+                if download_file(model_url, headers, output_path):
+                    total_downloaded += 1
+            
+            # Subtelny wskaźnik przechodzenia na kolejną stronę
+            page += 1
+                
+        except Exception as e:
+            print(f"  Błąd podczas pobierania modeli dla brzmienia {tone_title} (strona {page}): {e}")
+            break
+            
+    print(f"  Łącznie pobrano {total_downloaded} modeli A2 dla ID {tone_id}.")
+
 
 def search_and_download(query, headers, output_dir, limit=1, gears=None, sizes=None, sort=None, calibrated=False, info_only=False):
     print(f"\nWyszukiwanie w TONE3000 dla: '{query}'...")

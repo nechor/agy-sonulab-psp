@@ -4,13 +4,14 @@ Witaj w repozytorium wiedzy i analiz dla urządzenia **Sonulab StompStation PRO*
 
 ## Spis Dokumentów
 
-* ### 📄 [Instrukcja Obsługi StompStation PRO (Podsumowanie)](file:///c:/Users/dariu/agy/agy-sonulab/instrukcja.md)
-  Szczegółowe streszczenie oficjalnej instrukcji PDF w języku polskim. Zawiera opisy:
-  * Głównych funkcji i specyfikacji technicznej.
-  * Nawigacji fizycznej (enkodery, przełączniki nożne, kombinacje przycisków do zmiany banków).
-  * Łańcucha sygnałowego oraz poszczególnych efektów (Noise Gate, Compressor, Delay, Reverb, itp.).
-  * Konfiguracji i mapowania komunikatów MIDI CC (wraz z tabelą kontrolerów) oraz MIDI PC.
-  * Procedury aktualizacji oprogramowania (firmware) przy użyciu trybu UPD.
+* ### 📄 [Oficjalna Instrukcja Obsługi StompStation PRO (manual.pdf)](file:///c:/Users/dariu/agy/agy-sonulab/manual.pdf)
+  Kompletny, 70-stronicowy oficjalny podręcznik użytkownika w języku angielskim dla najnowszych wersji oprogramowania (firmware v1.4–v2.0+). Zawiera opisy:
+  * **Dynamic Chain:** Łańcuch do 16 bloków z możliwością dodawania, usuwania i zmiany kolejności efektów.
+  * **Nowe bloki DSP:** Dual Voice Pitch Harmonizer, Vintage Flanger, Vintage Chorus, Plate Reverb, Pickup Sim.
+  * **60 presetów w 20 bankach:** Pełne mapowanie MIDI Program Change (PC 0 do PC 59).
+  * **Rozszerzone sterowanie MIDI:** Tabela stałych kodów CC (CC 1–22, w tym CC 14 Wah, CC 15 EQ, CC 16 Pitch, CC 21/22 Preset Up/Down) oraz 3 kontrolery użytkownika (CC 32–127).
+  * **Kalibracja Ekspresji:** Dedykowany moduł kalibracji pedału ekspresji w menu *System Settings → Ctrl*.
+  * **Diagnostyka i zasilanie:** Ochrona Low Power oraz diagnostyka pętli masy i złączy TRS Type A.
 
 * ### 📄 [Lista Impulsów IR (Impulse Responses)](file:///c:/Users/dariu/agy/agy-sonulab/lista_ir.md)
   Spis fabrycznych i zaimportowanych impulsów głośnikowych (IR) w urządzeniu (22 pozycje). Zawiera nazwy i krótkie opisy ułatwiające orientację w dostępnych brzmieniach kolumn (np. British Cab, Daemon Cab, Bogner, Mesa, Fender).
@@ -21,10 +22,12 @@ Witaj w repozytorium wiedzy i analiz dla urządzenia **Sonulab StompStation PRO*
   * Klasyfikacja profili na wersje **[RIG / CAB]** (zawierające gotową symulację kolumny i mikrofonu) oraz **[AMP ONLY]** (czysty sygnał z samej głowy wzmacniacza, wymagający użycia bloku IR).
 
 * ### 🛠️ [Skrypt Pobierania NAM A2 (download_nam.py)](file:///c:/Users/dariu/agy/agy-sonulab/download_nam.py)
-  Narzędzie CLI w języku Python ułatwiające wyszukiwanie, sprawdzanie metadanych (pobrania, polubienia) i pobieranie modeli NAM A2 z portalu TONE3000.com.
+  Narzędzie CLI w języku Python ułatwiające wyszukiwanie, sprawdzanie metadanych (pobrania, polubienia) i pobieranie modeli NAM A2 z portalu TONE3000.com. Obsługuje automatyczne stronicowanie API (zawsze pobiera kompletną paczkę modeli ze wszystkich stron dla danego Tone ID).
+
 
 * ### 🤖 Skille Agenta (w folderze [.agents/skills](file:///c:/Users/dariu/agy/agy-sonulab/.agents/skills)):
-  * **[new-nam](file:///c:/Users/dariu/agy/agy-sonulab/.agents/skills/new-nam/SKILL.md):** Skrypujący organizator plików w Pythonie. Skanuje pobrane pliki ZIP oraz pliki bezpośrednie w Downloads, segregując profile `.nam`, impulsy `.wav`/`.ir` oraz presety `.pst` (Sonulab) do odpowiednich folderów w `Documents\nam_ir\`.
+  * **[stompstation-manual](file:///c:/Users/dariu/agy/agy-sonulab/.agents/skills/stompstation-manual/SKILL.md):** Dedykowany skill i indeks do przeszukiwania oficjalnego podręcznika `manual.pdf` (tabela CC 1–22, nawigacja, kalibracja, bloki DSP, skrypt pomocniczy do odczytu stron).
+  * **[new-nam](file:///c:/Users/dariu/agy/agy-sonulab/.agents/skills/new-nam/SKILL.md):** Skryptujący organizator plików w Pythonie. Skanuje pobrane pliki ZIP oraz pliki bezpośrednie w Downloads, segregując profile `.nam`, impulsy `.wav`/`.ir` oraz presety `.pst` (Sonulab) do odpowiednich folderów w `Documents\nam_ir\`.
   * **[tone3000-search](file:///c:/Users/dariu/agy/agy-sonulab/.agents/skills/tone3000-search/SKILL.md):** Odpytywanie portalu o metadane i statystyki brzmień.
   * **[tone3000-download](file:///c:/Users/dariu/agy/agy-sonulab/.agents/skills/tone3000-download/SKILL.md):** Automatyczne pobieranie plików `.nam` na podstawie zapytań lub ID.
 

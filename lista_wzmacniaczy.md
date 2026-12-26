@@ -148,4 +148,25 @@ Poniżej znajduje się szczegółowa analiza i identyfikacja 24 profili wzmacnia
 
 ---
 
-*Ostatnia aktualizacja szczegółowych opisów: 2026-07-18*
+## 7. Dodatkowa Kolekcja Profili NAM z Portalu TONE3000 (Zapisana w `Documents\nam_ir\nam`)
+
+Szczegółowa dokumentacja dodatkowych, wieloelementowych paczek profili wzmacniaczy pobranych ze wszystkich stron API portalu TONE3000.com znajduje się w pliku:
+👉 **[Dokumentacja Kolekcji NAM TONE3000](file:///C:/Users/dariu/Documents/nam_ir/kolekcja_nam.md)**
+
+W kolekcji pobrano kompletne zestawy ze wszystkich stron API dla każdego Tone ID:
+* **Friedman BE-100** *(Tone ID: 72085, **21 modeli A2** – nazwy `be-g1`..`gmax`, `be-hbe-g1`..`gmax`, `be-ts808`, autor: deathblossomaudio)*
+
+* **Marshall JVM410H FULL Pack A2** *(Tone ID: 67714, **53 modele A2** – wszystkie kanały i tryby Clean/Crunch/OD1/OD2, autor: ampspedalspickups)*
+* **Orange Rockerverb MK3 v2** *(Tone ID: 1844, 7 profili A2, prefiks `or-`, autor: servusjon / Canov+Arnold)*
+
+* **Headfirst Double Dirty Shirley** *(Tone ID: 72410, 6 profili A2, autor: jamborinski)*
+* **Friedman Twin Sister** *(Tone ID: 5353, 6 profili A2, autor: soothsayeraudio)*
+* **Orange Rockerverb MK3 z kolumną Orange 4x12** *(Tone ID: 45209, 2 profile A2 Crunch & Hi-Gain, autor: gedungbunyi)*
+
+---
+
+*Ostatnia aktualizacja szczegółowych opisów: 2026-07-25*
+
+
+
+

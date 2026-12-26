@@ -39,9 +39,15 @@ You can apply filters when searching to download the correct tone:
 - `--sort`: Sort by `best-match`, `newest`, `oldest`, `trending`, or `downloads-all-time`.
 - `--calibrated`: Only download calibrated models.
 
+## ⚠️ Important: API Pagination & Complete Pack Downloads
+- TONE3000 API paginates `/models` endpoints in sets of 10 items per page.
+- The `download_nam.py` script automatically iterates through **all pages** (`page=1, 2, ...`) for any Tone ID to ensure that **the complete set of files/models** is downloaded (e.g. including Clean, Edge-of-Breakup, Crunch, and Lead captures across all gain levels).
+- **Rule:** Always download the entire pack (all pages/models) for a given Tone ID rather than partial results.
+
 ## Workflow
 When the user asks to download a tone:
 1. Extract the search query, Tone ID, or file list from the user request.
 2. Determine the desired output directory (if specified).
-3. Run the python command with matching parameters.
-4. Verify the download succeeded (check if `.nam` files were saved in the output directory) and report the files back to the user.
+3. Run the python command with matching parameters (`download_nam.py` will iterate all pages automatically).
+4. Verify the download succeeded (check if `.nam` files across all pages were saved in the output directory) and report the complete count of downloaded files to the user.
+

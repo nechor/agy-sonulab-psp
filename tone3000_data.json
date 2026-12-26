@@ -1,0 +1,750 @@
+{
+  "72085": {
+    "id": 72085,
+    "user_id": "bfa24c9b-41bf-475d-853f-2728a54a735c",
+    "title": "FRIEDMAN BE-100 ",
+    "description": "Friedman BE-100 – Full Gain Capture Pack\n\nEpochs Aim: 400 A2 Standard | Reamp Box: Countryman 85\n\nThe Friedman BE-100 is widely regarded as one of the finest hot-rodded British amplifiers ever built, delivering everything from articulate vintage crunch to massive, harmonically rich high-gain tones. Designed by Dave Friedman, the BE-100 combines classic British character with modern versatility, offering exceptional touch sensitivity, clarity, and sustain.\n\nThis pack features complete captures of the BE AND HBE (FAT ENGAGED) channel, with the gain control captured from 1 through 10, allowing you to experience the full range of the amplifier exactly as it was dialed in. From edge-of-breakup rhythm tones and classic rock crunch to thick, saturated lead sounds and modern high-gain aggression, every stage of the amp's gain structure has been faithfully preserved.\n\nEach capture was created using my personal settings, carefully chosen to showcase the BE-100 at its best while maintaining its dynamic response, tight low end, rich midrange, and smooth top-end presence. These captures clean up beautifully with your guitar's volume control and respond naturally to your picking dynamics, just like the real amplifier.\n\nPlease Note: This is a full amplifier capture package featuring both channels and gain settings from 1–10. No cabinet IR is included, giving you complete freedom to pair the captures with your preferred cabinet simulations, IRs, or speaker solutions. Please check out my IR pack that pairs well with all high gain amps!",
+    "created_at": "2026-06-19T01:49:40.634606+00:00",
+    "updated_at": "2026-06-19T01:49:40.634606+00:00",
+    "images": [
+      "https://api.tone3000.com/storage/v1/object/public/images/xj3sycz3i09.jpg"
+    ],
+    "is_public": true,
+    "links": [
+      "https://www.instagram.com/deathblossomaudio"
+    ],
+    "models_count": 0,
+    "favorites_count": 39,
+    "downloads_count": 1307,
+    "license": "t3k",
+    "sizes": null,
+    "a1_models_count": 0,
+    "a2_models_count": 21,
+    "irs_count": 0,
+    "custom_models_count": 0,
+    "user": {
+      "id": "bfa24c9b-41bf-475d-853f-2728a54a735c",
+      "avatar_url": "https://api.tone3000.com/storage/v1/object/public/avatars/zhvvc9lmlr.jpg",
+      "username": "deathblossomaudio",
+      "url": "https://www.tone3000.com/deathblossomaudio"
+    },
+    "makes": [
+      {
+        "id": 89,
+        "name": "Friedman BE 100"
+      }
+    ],
+    "tags": [
+      {
+        "id": 66220,
+        "name": "amp capture"
+      },
+      {
+        "id": 187957,
+        "name": "amp profile"
+      },
+      {
+        "id": 182217,
+        "name": "authentic capture"
+      },
+      {
+        "id": 147618,
+        "name": "be100"
+      },
+      {
+        "id": 94754,
+        "name": "boutique amp"
+      },
+      {
+        "id": 187955,
+        "name": "boutique amplifier"
+      },
+      {
+        "id": 114620,
+        "name": "british amp"
+      },
+      {
+        "id": 58416,
+        "name": "classic rock"
+      },
+      {
+        "id": 108746,
+        "name": "clean tones"
+      },
+      {
+        "id": 2,
+        "name": "crunch"
+      },
+      {
+        "id": 94751,
+        "name": "dynamic response"
+      },
+      {
+        "id": 57612,
+        "name": "friedman"
+      },
+      {
+        "id": 190074,
+        "name": "friedman amplification"
+      },
+      {
+        "id": 190072,
+        "name": "friedman be100"
+      },
+      {
+        "id": 187948,
+        "name": "full amp capture"
+      },
+      {
+        "id": 65292,
+        "name": "guitar amplifier"
+      },
+      {
+        "id": 164699,
+        "name": "guitar tone"
+      },
+      {
+        "id": 56770,
+        "name": "hard rock"
+      },
+      {
+        "id": 56890,
+        "name": "high gain"
+      },
+      {
+        "id": 190079,
+        "name": "hot rodded marshall"
+      },
+      {
+        "id": 102062,
+        "name": "lead tone"
+      },
+      {
+        "id": 39,
+        "name": "metal"
+      },
+      {
+        "id": 58744,
+        "name": "mix ready"
+      },
+      {
+        "id": 85315,
+        "name": "modern rock"
+      },
+      {
+        "id": 103,
+        "name": "nam"
+      },
+      {
+        "id": 101032,
+        "name": "neural amp modeler"
+      },
+      {
+        "id": 6,
+        "name": "overdrive"
+      },
+      {
+        "id": 187952,
+        "name": "profile pack"
+      },
+      {
+        "id": 80372,
+        "name": "recording"
+      },
+      {
+        "id": 91,
+        "name": "rock"
+      },
+      {
+        "id": 107728,
+        "name": "studio capture"
+      },
+      {
+        "id": 106490,
+        "name": "tone3000"
+      },
+      {
+        "id": 66222,
+        "name": "tube amp"
+      },
+      {
+        "id": 94748,
+        "name": "valve amp"
+      }
+    ],
+    "url": "https://www.tone3000.com/tones/friedman-be-100--72085",
+    "format": "nam",
+    "gear": "amp"
+  },
+  "67714": {
+    "id": 67714,
+    "user_id": "e3cb371c-e7f1-4258-92be-dee55d427d4f",
+    "title": "Marshall JVM410H FULL Pack",
+    "description": "80+ Captures of the Marshall JVM410H\n\n*UPDATE*\n\nI've just updated the pack here, these are now the proper A2 files (not conversions). The initial A2 would have been \"conversions\" from A1, but now they're the ones from the original recordings.\n\n\nBroken up into each channel/mode stepping up in Gain:\nAPP-JVM-CLEAN-Orng\nAPP-JVM-CLEAN-Red\nAPP-JVM-CRUNCH-Green\nAPP-JVM-CRUNCH-Orng\nAPP-JVM-CRUNCH-Red\nAPP-JVM-OD1-Green\nAPP-JVM-OD1-Orng\nAPP-JVM-OD1-Red\nAPP-JVM-OD2-Green\nAPP-JVM-OD2-Orng\nAPP-JVM-OD2-Red\n\nHere's a cheat sheet to get you to some quick tones:\n--Scooped High Gain--\nAPP-JVM-OD2-Red-V\nAPP-JVM-OD2-Orange-V\n\n--Thick High Gain--\nAPP-JVM-OD1-Red-V\nAPP-JVM-OD1-Orange-V\n\n--Edge of Breakup--\nAPP-JVM-OD1-Green-II/III\nAPP-JVM-Clean-Orange-Vii\n\n--Crunch--\nAPP-JVM-Crunch-Orange-VII\nAPP-JVM-Crunch-Red-IV\n\n--Clean--\nAPP-JVM-Crunch-Green-III\nAPP-JVM-Crunch-Orange-III\nAPP-JVM-Clean-Orange-III",
+    "created_at": "2026-05-25T14:01:13.497711+00:00",
+    "updated_at": "2026-06-08T05:12:51.891+00:00",
+    "images": [
+      "https://api.tone3000.com/storage/v1/object/public/images/hbziuwyvtyq.jpg"
+    ],
+    "is_public": true,
+    "links": [
+      "https://youtu.be/edNeIQzP9bM"
+    ],
+    "models_count": 83,
+    "favorites_count": 100,
+    "downloads_count": 3690,
+    "license": "t3k",
+    "sizes": [
+      "standard"
+    ],
+    "a1_models_count": 83,
+    "a2_models_count": 83,
+    "irs_count": 0,
+    "custom_models_count": 0,
+    "user": {
+      "id": "e3cb371c-e7f1-4258-92be-dee55d427d4f",
+      "avatar_url": "https://api.tone3000.com/storage/v1/object/public/avatars/AmpsPedalsPickups-1727927034.jpg",
+      "username": "ampspedalspickups",
+      "url": "https://www.tone3000.com/ampspedalspickups"
+    },
+    "makes": [
+      {
+        "id": 5009,
+        "name": "Marshall JVM410H"
+      }
+    ],
+    "tags": [
+      {
+        "id": 65,
+        "name": "clean"
+      },
+      {
+        "id": 2,
+        "name": "crunch"
+      },
+      {
+        "id": 64738,
+        "name": "heavy metal"
+      },
+      {
+        "id": 56890,
+        "name": "high gain"
+      },
+      {
+        "id": 103,
+        "name": "nam"
+      },
+      {
+        "id": 91,
+        "name": "rock"
+      }
+    ],
+    "url": "https://www.tone3000.com/tones/marshall-jvm410h-full-pack-67714",
+    "format": "nam",
+    "gear": "amp"
+  },
+  "1844": {
+    "id": 1844,
+    "user_id": "afa8a17b-860c-409c-9adc-89857ee5ee7f",
+    "title": "Orange Rockerverb MK3 v2 (Canov+Arnold)",
+    "description": "This is a killer amp and Petr Canov did a killer job on capturing a good variety of different flavors of this amp without overwhelming:\n\n- Clean\n- Crunch G5\n- Rock G6\n- HiGain G5 + Fortin 808\n- HiGain G6 + Laney TI boost\n- HiGain G7\n- Jim Root ",
+    "created_at": "2023-05-01T17:15:41.772+00:00",
+    "updated_at": "2023-05-01T17:15:41.772+00:00",
+    "images": null,
+    "is_public": true,
+    "links": null,
+    "models_count": 7,
+    "favorites_count": 181,
+    "downloads_count": 4786,
+    "license": "t3k",
+    "sizes": [
+      "standard"
+    ],
+    "a1_models_count": 7,
+    "a2_models_count": 7,
+    "irs_count": 0,
+    "custom_models_count": 0,
+    "user": {
+      "id": "afa8a17b-860c-409c-9adc-89857ee5ee7f",
+      "avatar_url": "https://api.tone3000.com/storage/v1/object/public/avatars/servusjon-1681921139.jpg",
+      "username": "servusjon",
+      "url": "https://www.tone3000.com/servusjon"
+    },
+    "makes": [
+      {
+        "id": 1125,
+        "name": "Orange Rockerverb"
+      }
+    ],
+    "tags": [
+      {
+        "id": 160,
+        "name": "2000s"
+      },
+      {
+        "id": 65,
+        "name": "clean"
+      },
+      {
+        "id": 2,
+        "name": "crunch"
+      },
+      {
+        "id": 39,
+        "name": "metal"
+      },
+      {
+        "id": 103,
+        "name": "nam"
+      },
+      {
+        "id": 91,
+        "name": "rock"
+      }
+    ],
+    "url": "https://www.tone3000.com/tones/orange-rockerverb-mk3-v2-canovarnold-1844",
+    "format": "nam",
+    "gear": "amp"
+  },
+  "76664": {
+    "id": 76664,
+    "user_id": "22c1b938-564b-4bda-91b9-da82c17c8cd3",
+    "title": "Friedman Dirty Shirley 40 Watt",
+    "description": "Gain structure switch highest position, higher gain crunch base tone.... boost w/ your favorite overdrive to go wild.  Works well with cream back, greenback, v30 IRs\n\nSettings in pic - was captured around 10 o'clock on the master volume\n\nMy first capture so go easy on me :)",
+    "created_at": "2026-07-18T20:36:48.455663+00:00",
+    "updated_at": "2026-07-19T15:17:14.564+00:00",
+    "images": [
+      "https://api.tone3000.com/storage/v1/object/public/images/z7ualsz338e.jpg"
+    ],
+    "is_public": true,
+    "links": [],
+    "models_count": 0,
+    "favorites_count": 8,
+    "downloads_count": 283,
+    "license": "t3k",
+    "sizes": null,
+    "a1_models_count": 0,
+    "a2_models_count": 1,
+    "irs_count": 0,
+    "custom_models_count": 0,
+    "user": {
+      "id": "22c1b938-564b-4bda-91b9-da82c17c8cd3",
+      "avatar_url": null,
+      "username": "pamukparty",
+      "url": "https://www.tone3000.com/pamukparty"
+    },
+    "makes": [
+      {
+        "id": 2104,
+        "name": "Friedman Dirty Shirley 40W"
+      }
+    ],
+    "tags": [
+      {
+        "id": 2,
+        "name": "crunch"
+      },
+      {
+        "id": 103,
+        "name": "nam"
+      }
+    ],
+    "url": "https://www.tone3000.com/tones/friedman-dirty-shirley-40-watt-76664",
+    "format": "nam",
+    "gear": "amp"
+  },
+  "72410": {
+    "id": 72410,
+    "user_id": "fa910b83-22bb-41d7-b789-d8084a61ef06",
+    "title": "Headfirst Double Dirty Shirley",
+    "description": "My Headfirst Double Dirty Shirley, which itself is a clone of the Friedman Dirty Shirley. Sounds very similar to the real amp as the preamp circuit is the same (it has some additional features but can be set identically) and the power section is very similar (5881s + JTM45 style Hammond transformers). \n\nMight not exactly match the real amp as it doesn't have custom wound Friedman transformers but it gets really close to the real thing, maybe slightly more vintage/JTM45ish sounding.\n\nInstead of channel, S1/S2/S3 indicates the structure which can be thought of as the overall voice/gain setting of the amp. Basically S1 is more JTMish and cleaner, S2 is more JCMish and dirtier, and S3 is the most saturated and modded Marshallish. Technically the preamp is a modified/fattened up JCM800 2204 style preamp, but those structure descriptions are kind of analogous to how it works in practice.\n\nAdditional features over a regular Dirty Shirley are a depth knob (like the Twin Sister), three-way bright switch, and 2 types of boosts (simple fat cap gain/girth boost and/or a high voltage FET solid state gain boost which kind of imitates a Jose gain stage but without a tube). These will be indicated in the capture name if they are present, otherwise the amp will voiced to more or less a stock Dirty Shirley with a depth knob (which is usually how I prefer voicing it).\n\nSo a standard name would be:\nHF DDS S2 JCM Crunch-g65 b38 m75 t70 d40 p72 M30\ni.e. \"Headfirst Double Dirty Shirley Structure 2 JCM Style Crunch-gain 65% bass 38% middle 75% treble 70% depth 40% presense 72% Master 30%\"\n\nAnd if the more subtle bright setting, Boost, and FET are included it would be:\nHF DDS S2 Br1 Bst FET JCM Crunch-g65 b38 m75 t70 d40 p72 M30\nwhere Br1 would refer to the more subtle bright position. Br2 would indicate its the more aggressive bright position. And of course, no bright indicated means the bright switch is off.",
+    "created_at": "2026-06-21T04:39:18.561517+00:00",
+    "updated_at": "2026-06-21T16:01:59.135+00:00",
+    "images": [
+      "https://api.tone3000.com/storage/v1/object/public/images/0kc87xwm6s1r.jpg"
+    ],
+    "is_public": true,
+    "links": [],
+    "models_count": 0,
+    "favorites_count": 9,
+    "downloads_count": 238,
+    "license": "t3k",
+    "sizes": null,
+    "a1_models_count": 0,
+    "a2_models_count": 6,
+    "irs_count": 0,
+    "custom_models_count": 0,
+    "user": {
+      "id": "fa910b83-22bb-41d7-b789-d8084a61ef06",
+      "avatar_url": "https://api.tone3000.com/storage/v1/object/public/avatars/gyqyz4qubqw.jpg",
+      "username": "jamborinski",
+      "url": "https://www.tone3000.com/jamborinski"
+    },
+    "makes": [
+      {
+        "id": 53291,
+        "name": "Double Dirty Shirley"
+      },
+      {
+        "id": 53290,
+        "name": "Headfirst"
+      }
+    ],
+    "tags": [
+      {
+        "id": 130745,
+        "name": "dirty shirley"
+      },
+      {
+        "id": 192431,
+        "name": "double dirty shirley"
+      },
+      {
+        "id": 57612,
+        "name": "friedman"
+      },
+      {
+        "id": 192430,
+        "name": "headfirst"
+      },
+      {
+        "id": 103,
+        "name": "nam"
+      }
+    ],
+    "url": "https://www.tone3000.com/tones/headfirst-double-dirty-shirley-72410",
+    "format": "nam",
+    "gear": "amp"
+  },
+  "5353": {
+    "id": 5353,
+    "user_id": "f27824f7-1ef8-444a-9d3a-bdd278b80629",
+    "title": "Friedman Twin Sister",
+    "description": "I was able to borrow a good friend's Friedman Twin Sister and use it on a few tracks and I absolutely loved it. \n\nI think these profiles are extremely versatile and can go from chimey clean to hard rock and anywhere in between just depending on what flavor of cabinet/gain level/guitar you are using. \n\nI included a low, medium, and higher gain sound with the gain structure in both its highest gain and medium settings. \n\nUp = Highest Gain\nDown = Less Gain\n\nI especially love it for classic rock sounds with greenbacks, or chimier country sounds with an alnico blue or gold. \n\nTested with a Nash T57 Telecaster and Kauer Starliner Express.",
+    "created_at": "2024-01-07T03:31:54.813+00:00",
+    "updated_at": "2024-01-07T03:33:42.823+00:00",
+    "images": null,
+    "is_public": true,
+    "links": null,
+    "models_count": 6,
+    "favorites_count": 35,
+    "downloads_count": 571,
+    "license": "t3k",
+    "sizes": [
+      "standard"
+    ],
+    "a1_models_count": 6,
+    "a2_models_count": 6,
+    "irs_count": 0,
+    "custom_models_count": 0,
+    "user": {
+      "id": "f27824f7-1ef8-444a-9d3a-bdd278b80629",
+      "avatar_url": "https://api.tone3000.com/storage/v1/object/public/avatars/SoothsayerAudio-1688663127.jpg",
+      "username": "soothsayeraudio",
+      "url": "https://www.tone3000.com/soothsayeraudio"
+    },
+    "makes": [
+      {
+        "id": 4598,
+        "name": "Friedman Twin Sister"
+      }
+    ],
+    "tags": [
+      {
+        "id": 109,
+        "name": "breakup"
+      },
+      {
+        "id": 661,
+        "name": "country"
+      },
+      {
+        "id": 103,
+        "name": "nam"
+      },
+      {
+        "id": 91,
+        "name": "rock"
+      },
+      {
+        "id": 152,
+        "name": "valve"
+      }
+    ],
+    "url": "https://www.tone3000.com/tones/friedman-twin-sister-5353",
+    "format": "nam",
+    "gear": "amp"
+  },
+  "28956": {
+    "id": 28956,
+    "user_id": "58934e6d-305b-4a2a-a89e-5790fe0d8599",
+    "title": "Orange Rockerverb 50 - Full Rig",
+    "description": "Orange Rockerverb 50\nHigh Gain captures (no boost)\n\nFull Rig - Mix Ready tones (Left + Right Guitar Tracks)\n\nStandard and xSTD captures",
+    "created_at": "2025-05-16T15:14:01.766142+00:00",
+    "updated_at": "2025-05-16T18:03:27.176+00:00",
+    "images": [
+      "https://api.tone3000.com/storage/v1/object/public/images/84353e2wpdk.jpg"
+    ],
+    "is_public": true,
+    "links": [],
+    "models_count": 4,
+    "favorites_count": 117,
+    "downloads_count": 7912,
+    "license": "t3k",
+    "sizes": [
+      "standard",
+      "custom"
+    ],
+    "a1_models_count": 2,
+    "a2_models_count": 2,
+    "irs_count": 0,
+    "custom_models_count": 2,
+    "user": {
+      "id": "58934e6d-305b-4a2a-a89e-5790fe0d8599",
+      "avatar_url": "https://api.tone3000.com/storage/v1/object/public/avatars/xd88xo9nt89.jpg",
+      "username": "alphagazer",
+      "url": "https://www.tone3000.com/alphagazer"
+    },
+    "makes": [
+      {
+        "id": 1778,
+        "name": "Orange RockerVerb 50"
+      }
+    ],
+    "tags": [
+      {
+        "id": 56891,
+        "name": "full rig"
+      },
+      {
+        "id": 282,
+        "name": "grunge"
+      },
+      {
+        "id": 56890,
+        "name": "high gain"
+      },
+      {
+        "id": 118,
+        "name": "high-gain"
+      },
+      {
+        "id": 58744,
+        "name": "mix ready"
+      },
+      {
+        "id": 103,
+        "name": "nam"
+      },
+      {
+        "id": 60061,
+        "name": "orange"
+      },
+      {
+        "id": 140,
+        "name": "punk"
+      },
+      {
+        "id": 91,
+        "name": "rock"
+      },
+      {
+        "id": 64581,
+        "name": "rockerverb"
+      }
+    ],
+    "url": "https://www.tone3000.com/tones/orange-rockerverb-50-full-rig-28956",
+    "format": "nam",
+    "gear": "amp-cab"
+  },
+  "45209": {
+    "id": 45209,
+    "user_id": "7fbe9b78-1631-49f4-8629-1bbfa82004ae",
+    "title": "Orange Rockerverb MK3 With CAB Orange 4x12",
+    "description": "Orange Rockerverb MK3 (EQ Amp Flat, FabFilter EQ Low Cut)\nCAB IR Orange 4x12",
+    "created_at": "2025-11-30T18:09:07.468681+00:00",
+    "updated_at": "2025-11-30T18:10:59.159+00:00",
+    "images": [
+      "https://api.tone3000.com/storage/v1/object/public/images/94psbeuf4nd.jpg"
+    ],
+    "is_public": true,
+    "links": [],
+    "models_count": 2,
+    "favorites_count": 95,
+    "downloads_count": 6943,
+    "license": "t3k",
+    "sizes": [
+      "standard"
+    ],
+    "a1_models_count": 2,
+    "a2_models_count": 2,
+    "irs_count": 0,
+    "custom_models_count": 0,
+    "user": {
+      "id": "7fbe9b78-1631-49f4-8629-1bbfa82004ae",
+      "avatar_url": "https://api.tone3000.com/storage/v1/object/public/avatars/uv65mkjlutr.jpg",
+      "username": "gedungbunyi",
+      "url": "https://www.tone3000.com/gedungbunyi"
+    },
+    "makes": [
+      {
+        "id": 77,
+        "name": "Orange Rockerverb mk3"
+      }
+    ],
+    "tags": [
+      {
+        "id": 242,
+        "name": "guitar"
+      },
+      {
+        "id": 103,
+        "name": "nam"
+      },
+      {
+        "id": 60061,
+        "name": "orange"
+      },
+      {
+        "id": 66630,
+        "name": "orange amps"
+      },
+      {
+        "id": 64581,
+        "name": "rockerverb"
+      }
+    ],
+    "url": "https://www.tone3000.com/tones/orange-rockerverb-mk3-with-cab-orange-4x12-45209",
+    "format": "nam",
+    "gear": "amp-cab"
+  },
+  "41250": {
+    "id": 41250,
+    "user_id": "8c8d388b-4332-4458-a842-209a4e86e8db",
+    "title": "Marshall JVM410H - 100 Watt Head Boosted",
+    "description": "Marshall JVM410H Boosted OD1 Channel\nCaptured the head alone, then cycled through various IR's and EQ settings, landed on this configuration.\n\nPack Description:\n-Contains 1 Full Rig Tone and 1 Head only Capture (6 files in total)\n-Available in Custom (high accuracy), Standard and Lite (around 1000 Epochs each)\n-Tight and Heavy. Suitable for Thrash, Death Metal, Black Metal etc.\n-I recommend boosting the treble in your NAM player because there's a HP filter baked in to remove the fizz/hiss \n-It's a pretty clean capture, but if your signal is a bit noisy, try Bertom Denoiser, it will help clean up the tone along side of the built in gate https://bertomaudio.com/denoiser-classic.html\n \nTake it for a Rip! \\m/ \nAudio Sample:\nhttps://www.youtube.com/watch?v=OKShfHIYD3E\n\nSub to my YT channel for free NAM captures, IR's and plugins.\nhttps://www.youtube.com/@mattvdh\nCheers",
+    "created_at": "2025-10-23T14:27:07.098693+00:00",
+    "updated_at": "2025-11-16T17:37:19.265+00:00",
+    "images": null,
+    "is_public": true,
+    "links": [
+      "https://www.youtube.com/@mattvdh",
+      "https://www.youtube.com/watch?v=OKShfHIYD3E"
+    ],
+    "models_count": 3,
+    "favorites_count": 42,
+    "downloads_count": 3308,
+    "license": "t3k",
+    "sizes": [
+      "standard",
+      "lite",
+      "custom"
+    ],
+    "a1_models_count": 2,
+    "a2_models_count": 1,
+    "irs_count": 0,
+    "custom_models_count": 1,
+    "user": {
+      "id": "8c8d388b-4332-4458-a842-209a4e86e8db",
+      "avatar_url": "https://api.tone3000.com/storage/v1/object/public/avatars/mattvdh-1682997224.jpg",
+      "username": "mattvdh",
+      "url": "https://www.tone3000.com/mattvdh"
+    },
+    "makes": [
+      {
+        "id": 984,
+        "name": "Marshall JVM 410H OD1 Channel"
+      }
+    ],
+    "tags": [
+      {
+        "id": 60567,
+        "name": "black metal"
+      },
+      {
+        "id": 58572,
+        "name": "death metal"
+      },
+      {
+        "id": 56890,
+        "name": "high gain"
+      },
+      {
+        "id": 118,
+        "name": "high-gain"
+      },
+      {
+        "id": 75806,
+        "name": "marshall jvm"
+      },
+      {
+        "id": 60796,
+        "name": "marshally"
+      },
+      {
+        "id": 39,
+        "name": "metal"
+      },
+      {
+        "id": 103,
+        "name": "nam"
+      },
+      {
+        "id": 58498,
+        "name": "thrash"
+      }
+    ],
+    "url": "https://www.tone3000.com/tones/marshall-jvm410h-100-watt-head-boosted-41250",
+    "format": "nam",
+    "gear": "amp-cab"
+  },
+  "32259": {
+    "id": 32259,
+    "user_id": "37263440-6665-4623-ac11-f613d5273c8a",
+    "title": "Friedman",
+    "description": "Friedman DS40 (Dirty Shirley) + CAB 1x12",
+    "created_at": "2025-07-09T19:10:50.922159+00:00",
+    "updated_at": "2025-07-09T19:10:50.922159+00:00",
+    "images": [
+      "https://api.tone3000.com/storage/v1/object/public/images/e92lb3qx1b.jpg"
+    ],
+    "is_public": true,
+    "links": [],
+    "models_count": 1,
+    "favorites_count": 25,
+    "downloads_count": 1803,
+    "license": "t3k",
+    "sizes": [
+      "standard"
+    ],
+    "a1_models_count": 1,
+    "a2_models_count": 1,
+    "irs_count": 0,
+    "custom_models_count": 0,
+    "user": {
+      "id": "37263440-6665-4623-ac11-f613d5273c8a",
+      "avatar_url": null,
+      "username": "leosoaresleite",
+      "url": "https://www.tone3000.com/leosoaresleite"
+    },
+    "makes": [
+      {
+        "id": 5656,
+        "name": "Friedman Dirty Shirley"
+      }
+    ],
+    "tags": [
+      {
+        "id": 57612,
+        "name": "friedman"
+      },
+      {
+        "id": 103,
+        "name": "nam"
+      }
+    ],
+    "url": "https://www.tone3000.com/tones/friedman-32259",
+    "format": "nam",
+    "gear": "amp-cab"
+  }
+}
